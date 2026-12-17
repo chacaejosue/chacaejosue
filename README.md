@@ -7,11 +7,11 @@
 </p>
 
 <p align="center">
-  <strong>Josué Chacae</strong> &bull; <code>UAGRM &bull; 7.º Semestre (70%)</code> &bull; <code>Bolivia</code>
+  <strong>Josué Chacae</strong> &bull; <code>UAGRM &bull; 8.º Semestre (80%)</code> &bull; <code>Bolivia</code>
 </p>
 
 <p align="center">
-  <em>Backend Seguro &bull; Ciberseguridad Aplicada &bull; Arquitectura de Sistemas</em>
+  <em>Desarrollo Web Full Stack &bull; Bases de Datos &bull; Ciberseguridad</em>
 </p>
 
 <p align="center">
@@ -21,7 +21,7 @@
   <a href="https://www.linkedin.com/in/chacae-josue">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="https://josuechacae.dev/cv-josue-chacae.pdf">
+  <a href="https://josuechacae.dev/cv-es.pdf">
     <img src="https://img.shields.io/badge/CV_PDF-0ea5e9?style=flat-square&logo=adobeacrobatreader&logoColor=white" alt="CV" />
   </a>
   <a href="https://josuechacae.dev/#contacto">
@@ -41,40 +41,40 @@
 <table width="100%">
 <tr>
 <td width="500" valign="top">
-  <a href="https://github.com/chacaejosue/finpal">
+  <a href="https://github.com/GoTech-Studio/finpal">
     <img src="./assets/projects/finpal.svg" alt="FinPal" width="100%">
   </a>
   <br><br>
-  <strong><a href="https://github.com/chacaejosue/finpal">FinPal</a></strong><br>
-  Control de finanzas personales y préstamos con simulador francés, PostgreSQL RLS y cifrado en servidor.
+  <strong><a href="https://github.com/GoTech-Studio/finpal">FinPal</a></strong><br>
+  Control de préstamos y finanzas personales con amortización francesa, PostgreSQL RLS y cifrado AES-256-GCM en servidor.
 </td>
 <td width="500" valign="top">
-  <a href="https://github.com/chacaejosue/pass-forge">
-    <img src="./assets/projects/passforge.svg" alt="PassForge" width="100%">
-  </a>
-  <br><br>
-  <strong><a href="https://github.com/chacaejosue/pass-forge">PassForge</a></strong><br>
-  Generador seguro de contraseñas basado en <code>secrets</code> (CSPRNG), con Flask API y cliente en Astro.
-</td>
-</tr>
-<tr>
-<td valign="top">
-  <sub><code>Next.js 16</code> &bull; <code>TypeScript</code> &bull; <code>Supabase</code> &bull; <code>PostgreSQL</code></sub><br>
-  <sub><a href="https://github.com/chacaejosue/finpal">Ver repositorio &rarr;</a></sub>
-</td>
-<td valign="top">
-  <sub><code>Python 3</code> &bull; <code>Flask API</code> &bull; <code>Astro</code> &bull; <code>CSPRNG</code></sub><br>
-  <sub><a href="https://passforge.vercel.app/">Probar demo en vivo &rarr;</a></sub>
-</td>
-</tr>
-<tr>
-<td width="500" valign="top">
-  <a href="https://github.com/chacaejosue/finora">
+  <a href="https://github.com/GoTech-Studio/finora">
     <img src="./assets/projects/finora.svg" alt="Finora" width="100%">
   </a>
   <br><br>
-  <strong><a href="https://github.com/chacaejosue/finora">Finora</a></strong><br>
-  Sistema de venta directa por catálogo con inventario kardex, cobranzas en cuotas y reportería comercial.
+  <strong><a href="https://github.com/GoTech-Studio/finora">Finora</a></strong><br>
+  Sistema de venta directa por catálogo con inventario kardex, cobranzas a crédito y reportería comercial.
+</td>
+</tr>
+<tr>
+<td valign="top">
+  <sub><code>Next.js</code> &bull; <code>TypeScript</code> &bull; <code>Supabase</code> &bull; <code>AES-256-GCM</code></sub><br>
+  <sub><a href="https://github.com/GoTech-Studio/finpal">Ver repositorio &rarr;</a> &bull; <a href="https://finpal-tan.vercel.app/">Demo en vivo &rarr;</a></sub>
+</td>
+<td valign="top">
+  <sub><code>Laravel</code> &bull; <code>PHP</code> &bull; <code>MySQL</code> &bull; <code>Scrum</code></sub><br>
+  <sub><a href="https://github.com/GoTech-Studio/finora">Ver repositorio &rarr;</a> &bull; <a href="https://sistema-finora.up.railway.app/">Sitio en vivo &rarr;</a></sub>
+</td>
+</tr>
+<tr>
+<td width="500" valign="top">
+  <a href="https://github.com/chacaejosue/passforge">
+    <img src="./assets/projects/passforge.svg" alt="PassForge" width="100%">
+  </a>
+  <br><br>
+  <strong><a href="https://github.com/chacaejosue/passforge">PassForge</a></strong><br>
+  Generador seguro de contraseñas basado en <code>secrets</code> (CSPRNG), con Flask REST API y cliente en Astro.
 </td>
 <td width="500" valign="top">
   <a href="https://github.com/chacaejosue/body-index">
@@ -87,12 +87,12 @@
 </tr>
 <tr>
 <td valign="top">
-  <sub><code>Laravel MVC</code> &bull; <code>PHP 8</code> &bull; <code>MySQL</code> &bull; <code>Scrum</code></sub><br>
-  <sub><a href="https://github.com/chacaejosue/finora">Ver repositorio &rarr;</a></sub>
+  <sub><code>Python 3</code> &bull; <code>Flask API</code> &bull; <code>Astro</code> &bull; <code>CSPRNG</code></sub><br>
+  <sub><a href="https://github.com/chacaejosue/passforge">Ver repositorio &rarr;</a> &bull; <a href="https://passforge.vercel.app/">Demo en vivo &rarr;</a></sub>
 </td>
 <td valign="top">
-  <sub><code>Python 3</code> &bull; <code>FastAPI</code> &bull; <code>Next.js 15</code> &bull; <code>TypeScript</code></sub><br>
-  <sub><a href="https://bodyindex-fresh.vercel.app/">Probar demo en vivo &rarr;</a></sub>
+  <sub><code>Python 3</code> &bull; <code>FastAPI</code> &bull; <code>Next.js</code> &bull; <code>TypeScript</code></sub><br>
+  <sub><a href="https://github.com/chacaejosue/body-index">Ver repositorio &rarr;</a> &bull; <a href="https://bodyindex-fresh.vercel.app/">Demo en vivo &rarr;</a></sub>
 </td>
 </tr>
 </table>
@@ -116,7 +116,7 @@
 </td>
 <td width="500" valign="top">
   <strong>Backend & Web</strong><br><br>
-  <code>Next.js 15</code> &bull; <code>Flask REST API</code> &bull; <code>Laravel MVC</code><br>
+  <code>Next.js 16</code> &bull; <code>Flask REST API</code> &bull; <code>Laravel MVC</code><br>
   <code>Astro</code> &bull; <code>Tailwind CSS</code>
 </td>
 </tr>
@@ -128,7 +128,7 @@
 </td>
 <td width="500" valign="top">
   <strong>Seguridad & Herramientas</strong><br><br>
-  <code>CSPRNG & Criptografía</code> &bull; <code>Linux CLI</code><br>
+  <code>AES-256-GCM & CSPRNG</code> &bull; <code>Linux CLI</code><br>
   <code>Git / GitHub</code> &bull; <code>Redes TCP/IP</code> &bull; <code>Scrum</code>
 </td>
 </tr>
@@ -193,5 +193,5 @@
   <br><br>
   <a href="https://www.linkedin.com/in/chacae-josue">LinkedIn</a> &bull;
   <a href="https://josuechacae.dev">Portafolio</a> &bull;
-  <a href="https://josuechacae.dev/cv-josue-chacae.pdf">Descargar CV (PDF)</a>
+  <a href="https://josuechacae.dev/cv-es.pdf">Descargar CV (PDF)</a>
 </p>
